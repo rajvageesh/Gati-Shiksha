@@ -391,35 +391,35 @@ def home():
             "name": "Dr. Sanjay Kumar Pandey",
             "role": "Professor",
             "organization": "Jawaharlal Nehru University",
-            "image": "images/mentors/advisor-1.png"
+            "image": "images/mentors/advisor-1.webp"
         },
         {
             "category": "Academic Advisors",
             "name": "Mr. Arun Kumar Mishra",
             "role": "Best Teaching Methodology Awarded",
             "organization": "NCERT",
-            "image": "images/mentors/advisor-2.png"
+            "image": "images/mentors/advisor-2.webp"
         },
         {
             "category": "Education Experts",
             "name": "Mr. Khursheed Ahmed",
             "role": "President Awardee Teacher",
             "organization": None,
-            "image": "images/mentors/advisor-3.png"
+            "image": "images/mentors/advisor-3.webp"
         },
         {
             "category": "Science & Technology Advisors",
             "name": "Mr. Raj Kumar Mishra",
             "role": "GEO Scientist",
             "organization": "Government of India",
-            "image": "images/mentors/advisor-4.png"
+            "image": "images/mentors/advisor-4.webp"
         },
         {
             "category": "Science & Technology Advisors",
             "name": "Ms. Akanaksha Tripathi",
             "role": "GEO Scientist",
             "organization": "Government of India",
-            "image": "images/mentors/advisor-5.png"
+            "image": "images/mentors/advisor-5.webp"
         }
     ]
 

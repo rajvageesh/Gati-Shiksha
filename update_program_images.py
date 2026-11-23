@@ -10,7 +10,7 @@ with app.app_context():
     ).first()
 
     if stem:
-        stem.image = "stem_future.png"
+        stem.image = "stem_future.webp"
 
 
     school = Program.query.filter_by(
@@ -18,7 +18,7 @@ with app.app_context():
     ).first()
 
     if school:
-        school.image = "school_digitalisation.png"
+        school.image = "school_digitalisation.webp"
 
 
     db.session.commit()

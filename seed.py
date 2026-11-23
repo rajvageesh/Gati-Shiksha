@@ -22,7 +22,7 @@ programs = [
 
         "duration": "Workshop-based",
 
-        "image": "stem_future.png"
+        "image": "stem_future.webp"
     },
 
     {
@@ -54,7 +54,7 @@ programs = [
 
         "duration": "Custom Program",
 
-        "image": "school_digitalisation.png"
+        "image": "school_digitalisation.webp"
     }
 
 ]
@@ -128,7 +128,7 @@ leaders = [
             "through STEM, technology and innovation."
         ),
 
-        "image": 'swetank-sir.png'
+        "image": 'swetank-sir.webp'
     },
 
   
